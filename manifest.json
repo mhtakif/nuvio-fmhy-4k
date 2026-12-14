@@ -1,15 +1,60 @@
 {
   "name": "FMHY 4K Kaynaklari",
-  "version": "1.0.20261214.2015",
+  "version": "1.0.20261214.2039",
   "description": "FMHY 4K Tarayici ile uretilen Nuvio TV yerel eklentisi",
   "author": "FMHY 4K Tarayici",
   "scrapers": [
     {
-      "id": "fmhy-4k",
-      "name": "FMHY 4K",
-      "description": "Ev internetinden dogrulanmis yalnizca 4K (2160p) FMHY kaynaklari (4 kayitli kaynak)",
-      "version": "1.0.20261214.2015",
-      "filename": "providers/fmhy_4k.js",
+      "id": "fmhy-4k-movienerds",
+      "name": "FMHY 4K · MovieNerds",
+      "description": "MovieNerds (Yalnizca 4K)",
+      "version": "1.0.20261214.2039",
+      "filename": "providers/fmhy_4k_movienerds.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "fmhy-4k-sweetfox",
+      "name": "FMHY 4K · SweetFox",
+      "description": "SweetFox (Yalnizca 4K)",
+      "version": "1.0.20261214.2039",
+      "filename": "providers/fmhy_4k_sweetfox.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "fmhy-4k-cinemaos",
+      "name": "FMHY 4K · CinemaOS",
+      "description": "CinemaOS (Yalnizca 4K)",
+      "version": "1.0.20261214.2039",
+      "filename": "providers/fmhy_4k_cinemaos.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "fmhy-4k-flyflix",
+      "name": "FMHY 4K · Flyflix",
+      "description": "Flyflix (Yalnizca 4K)",
+      "version": "1.0.20261214.2039",
+      "filename": "providers/fmhy_4k_flyflix.js",
       "supportedTypes": [
         "movie",
         "tv"
