@@ -1,6 +1,6 @@
 {
   "name": "FMHY 4K Kaynaklari",
-  "version": "1.0.20261214.1959",
+  "version": "1.0.20261214.2015",
   "description": "FMHY 4K Tarayici ile uretilen Nuvio TV yerel eklentisi",
   "author": "FMHY 4K Tarayici",
   "scrapers": [
@@ -8,7 +8,7 @@
       "id": "fmhy-4k",
       "name": "FMHY 4K",
       "description": "Ev internetinden dogrulanmis yalnizca 4K (2160p) FMHY kaynaklari (4 kayitli kaynak)",
-      "version": "1.0.20261214.1959",
+      "version": "1.0.20261214.2015",
       "filename": "providers/fmhy_4k.js",
       "supportedTypes": [
         "movie",
