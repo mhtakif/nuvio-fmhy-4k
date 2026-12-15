@@ -1,14 +1,29 @@
 {
   "name": "FMHY 4K Kaynaklari",
-  "version": "1.0.20261215.1500",
+  "version": "1.0.20261215.2329",
   "description": "FMHY 4K Tarayici ile uretilen Nuvio TV yerel eklentisi",
   "author": "FMHY 4K Tarayici",
   "scrapers": [
     {
+      "id": "fmhy-4k-bikiniflix",
+      "name": "FMHY 4K · Bikiniflix",
+      "description": "Bikiniflix (>1080p (1440p/1920p/4K) · Nuvio 83/100)",
+      "version": "1.0.20261215.2329",
+      "filename": "providers/fmhy_4k_bikiniflix.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
       "id": "fmhy-4k-flyflix",
       "name": "FMHY 4K · Flyflix",
-      "description": "Flyflix (>1080p (1440p/1920p/4K) · Nuvio 91/100)",
-      "version": "1.0.20261215.1500",
+      "description": "Flyflix (>1080p (1440p/1920p/4K) · Nuvio 65/100)",
+      "version": "1.0.20261215.2329",
       "filename": "providers/fmhy_4k_flyflix.js",
       "supportedTypes": [
         "movie",
@@ -22,114 +37,9 @@
     {
       "id": "fmhy-4k-sweetfox",
       "name": "FMHY 4K · SweetFox",
-      "description": "SweetFox (>1080p (1440p/1920p/4K) · Nuvio 91/100)",
-      "version": "1.0.20261215.1500",
+      "description": "SweetFox (>1080p (1440p/1920p/4K) · Nuvio 0/100 · Yavas/Pasif)",
+      "version": "1.0.20261215.2329",
       "filename": "providers/fmhy_4k_sweetfox.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "enabled": true,
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "fmhy-4k-cinemaos",
-      "name": "FMHY 4K · CinemaOS",
-      "description": "CinemaOS (>1080p (1440p/1920p/4K) · Nuvio 64/100 · Yavas/Pasif)",
-      "version": "1.0.20261215.1500",
-      "filename": "providers/fmhy_4k_cinemaos.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "enabled": false,
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "fmhy-4k-arrowtv",
-      "name": "FMHY 4K · ArrowTV",
-      "description": "ArrowTV (>1080p (1440p/1920p/4K) · Nuvio 0/100 · Yavas/Pasif)",
-      "version": "1.0.20261215.1500",
-      "filename": "providers/fmhy_4k_arrowtv.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "enabled": false,
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "fmhy-4k-cinefork",
-      "name": "FMHY 4K · Cinefork",
-      "description": "Cinefork (>1080p (1440p/1920p/4K) · Nuvio 0/100 · Yavas/Pasif)",
-      "version": "1.0.20261215.1500",
-      "filename": "providers/fmhy_4k_cinefork.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "enabled": false,
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "fmhy-4k-cinevu",
-      "name": "FMHY 4K · CineVu",
-      "description": "CineVu (>1080p (1440p/1920p/4K) · Nuvio 58/100)",
-      "version": "1.0.20261215.1500",
-      "filename": "providers/fmhy_4k_cinevu.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "enabled": true,
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "fmhy-4k-movienerds",
-      "name": "FMHY 4K · MovieNerds",
-      "description": "MovieNerds (>1080p (1440p/1920p/4K) · Nuvio 0/100 · Yavas/Pasif)",
-      "version": "1.0.20261215.1500",
-      "filename": "providers/fmhy_4k_movienerds.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "enabled": false,
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "fmhy-4k-cineruv",
-      "name": "FMHY 4K · cineruv",
-      "description": "cineruv (>1080p (1440p/1920p/4K) · Nuvio 0/100 · Yavas/Pasif)",
-      "version": "1.0.20261215.1500",
-      "filename": "providers/fmhy_4k_cineruv.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "enabled": false,
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "fmhy-4k-7movies",
-      "name": "FMHY 4K · 7Movies",
-      "description": "7Movies (>1080p (1440p/1920p/4K) · Nuvio 0/100 · Yavas/Pasif)",
-      "version": "1.0.20261215.1500",
-      "filename": "providers/fmhy_4k_7movies.js",
       "supportedTypes": [
         "movie",
         "tv"
