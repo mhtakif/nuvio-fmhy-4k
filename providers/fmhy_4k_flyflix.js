@@ -32,8 +32,8 @@ var ACTIVE_SOURCES = [
     "defaultEnabled": false,
     "nuvioScore": 0,
     "calibrationSummary": "0/4 OK \xB7 837 ms \xB7 - \xB7 Sabit U\xE7 \xB7 TMDB:Atla \xB7 Puan:0",
-    "speedMBps": 4.2,
-    "latencyMs": 301
+    "speedMBps": 3.5,
+    "latencyMs": 789
   }
 ];
 var MIN_HEIGHT = 1440;

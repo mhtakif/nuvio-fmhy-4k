@@ -30,8 +30,8 @@ var ACTIVE_SOURCES = [
     "defaultEnabled": true,
     "nuvioScore": -1,
     "calibrationSummary": "",
-    "speedMBps": 4.4,
-    "latencyMs": 514
+    "speedMBps": 2.5,
+    "latencyMs": 1017
   }
 ];
 var MIN_HEIGHT = 1440;

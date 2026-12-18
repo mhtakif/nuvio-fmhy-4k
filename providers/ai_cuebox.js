@@ -18,8 +18,8 @@ var __async = (__this, __arguments, generator) => {
     step((generator = generator.apply(__this, __arguments)).next());
   });
 };
-var PROVIDER_NAME = "ArrowTV";
-var SITE_BASE_URL = "https://www.cinezo.st/";
+var PROVIDER_NAME = "Cuebox";
+var SITE_BASE_URL = "https://cuebox.tv/";
 var MIN_HEIGHT = 1440;
 var NEEDS_TMDB = false;
 var CHROME_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
